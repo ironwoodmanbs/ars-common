@@ -106,7 +106,6 @@ interface A9_to_M4 {
 // M4 -> A9; handlers run on A9.
 interface M4_to_A9 {
     oneway shm_send_from_M4_to_A9_log(in Array_full_log array_log);
-    oneway shm_send_from_M4_to_A9_settings(in Array_settings array_settings, in uint8 settings_set_number);
     oneway shm_send_from_M4_to_A9_one_setting(in uint8 one_setting, in uint16 setting_number);
     oneway shm_send_from_M4_to_A9_internal_data(in Array_internal_data array_internal_data);
     oneway shm_send_from_M4_to_A9_time(in uint16 year, in uint8 month, in uint8 day, in uint8 hour, in uint8 minute, in uint8 second);
