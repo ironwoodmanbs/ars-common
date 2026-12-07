@@ -72,7 +72,7 @@ interface A9_to_M4 {
     oneway shm_send_from_A9_to_M4_desc(in Array_desc array_desc, in uint8 desc_set_number, in uint8 desc_type);
     oneway shm_send_from_A9_to_M4_internal_data(in Array_internal_data array_internal_data);
     shm_send_from_A9_to_M4_log(in Array_log array_log, in uint8 log_set_number) -> uint8;
-    shm_ask_from_A9_to_M4_log(out Array_log array_log, in uint8 log_set_number) -> uint8;
+    shm_ask_from_A9_to_M4_log(out Array_full_log array_log) -> uint8;
     shm_send_from_A9_to_M4_settings_DI(in Array_settings_DI array_settings_DI) -> uint8;
     shm_send_from_A9_to_M4_settings_DO(in Array_settings_DO array_settings_DO, in uint8 settings_set_number) -> uint8;
     shm_send_from_A9_to_M4_one_binding(in Array_one_binding array_one_binding, in uint8 bind_type, in uint8 do_num) -> uint8;
